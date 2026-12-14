@@ -1,0 +1,8 @@
+[package]
+name = "fluid-ast"
+version = "0.1.0"
+edition = "2021"
+description = "Core spatial-liquid AST, smart merge engine, and responsive layout solver for LiquiCode"
+license = "MIT"
+
+[dependencies]
