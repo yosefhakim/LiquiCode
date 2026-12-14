@@ -1,1 +1,9 @@
+[package]
+name = "laravel-gemini"
+version = "0.1.0"
+edition = "2021"
+description = "Lightweight Gemini AI bridge for Laravel Rust and LiquiCode Fluid AST"
+license = "MIT"
 
+[dependencies]
+fluid-ast = { path = "../fluid-ast" }
